@@ -1,0 +1,24 @@
+body{
+    background-color: blueviolet;
+}
+#form{
+    background-color: antiquewhite;
+    width: 25%;
+    margin: 120px auto;
+    padding: 50px;
+    box-shadow: 10px 10px 5px;
+    border-radius: 5px;
+}
+#btn{
+    color: white;
+    background-color: rgb(82, 22, 138);
+    padding: 10px;
+    font-size: large;
+    border-radius: 7px;
+}
+@media screen and (max-width:700px){
+    #form{
+        width: 65%;
+        padding: 40px;
+    }
+}
